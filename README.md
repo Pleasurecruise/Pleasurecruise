@@ -24,15 +24,15 @@
 <!--START_SECTION:waka-->
 
 ```rust
-From: 18 July 2024 - To: 18 December 2026
+From: 18 July 2024 - To: 26 December 2026
 
-Total Time: 2,955 hrs 54 mins
+Total Time: 2,975 hrs 47 mins
 
-TypeScript                         943 hrs 15 mins       >>>>>>>>-----------------   30.76 %
-Markdown                           410 hrs 40 mins       >>>----------------------   13.39 %
-Java                               289 hrs 50 mins       >>-----------------------   09.45 %
-Python                             126 hrs 47 mins       >------------------------   04.14 %
-Other                              110 hrs 12 mins       >------------------------   03.59 %
+TypeScript                         947 hrs 4 mins        >>>>>>>>-----------------   30.62 %
+Markdown                           412 hrs 55 mins       >>>----------------------   13.35 %
+Java                               289 hrs 50 mins       >>-----------------------   09.37 %
+Python                             128 hrs 51 mins       >------------------------   04.17 %
+Other                              116 hrs 45 mins       >------------------------   03.78 %
 ```
 
 <!--END_SECTION:waka-->
